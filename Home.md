@@ -1,6 +1,6 @@
 # Welcome to the Realstate_Website-SPL- wiki!
 ## Smarthtech Properties Limited (SPL) – Real Estate Platform
-## Role: Web Developer
+
 
 Smarthtech Properties Limited (SPL) is a real estate website that provides users with detailed information about various properties. The platform helps users browse, search, and explore property listings efficiently.
 
